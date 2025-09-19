@@ -1,0 +1,9 @@
+overwrite
+append
+-rw-r--r-- 1 olas jelenag 58 Sep 19 11:50 both_out_and_err.txt
+-rw-r--r-- 1 olas jelenag 58 Sep 19 11:50 error_only.txt
+    616 1
+    389 2
+    786 3
+   1850 4
+   6359 5

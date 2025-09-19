@@ -1,0 +1,351 @@
+    1  pwd
+    2  cd ..
+    3  pwd
+    4  ls
+    5  cat
+    6  cat amazon_reviews_multilingual_US_v1_00.tsv|head -1
+    7  cat amazon_reviews_multilingual_US_v1_00.tsv|less 
+    8  pwd
+    9  script hw03_session.txt
+   10  cp /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip . unzip amazon_reviews_multilingual_US_v1_00.tsv.zip
+   11  cp
+   12  cat amazon_reviews_multilingual_US_v1_00.tvs
+   13  cp /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv
+   14  cp --help
+   15  amazon_reviews_multilingual_US_v1_00.tsv.zip
+   16  head -1 amazon_reviews_multilingual_US_v1_00.tsv > amazon_reviews_10k_random.tsv
+   17  cd ..
+   18  pwd
+   19  cd ..
+   20  pwd
+   21  ls
+   22  cat amazon_reviews_multilingual_US_v1_00.tsv|head -1
+   23  amazon_reviews_multilingual_US_v1_00.tsv|tail -n
+   24  cat
+   25  pwd
+   26  ed ..
+   27  pwd
+   28  cd ..
+   29  pwd
+   30  ls
+   31  cat
+   32  pwd
+   33  cd ..
+   34  pwd
+   35  ls
+   36  cat amazon_reviews_multilingual_US_v1_00.tsv|head -1
+   37  cat amazon_reviews_multilingual_US_v1_00.tsv| tail -n
+   38  cat amazon_reviews_multilingual_US_v1_00.tsv|tail -1
+   39  cat amazon_reviews_multilingual_US_v1_00.tsv|wc -1
+   40  wc -1 amazon_reviews_10k_random.tsv
+   41  wc -1 amazon_reviews_10k_random.tsv > counts.txt
+   42  cat amazon_reviews_10k_random.tsv|wc -1
+   43  script hw03_session.txt
+   44  pwd
+   45  -p hw03
+   46  mkdir -p hw03
+   47  cd hw 03
+   48  pwd
+   49  tmux
+   50  cat amazon_header.txt
+   51  pwd
+   52  tmux ls
+   53  tmux new-session -s homework3 
+   54  tmux
+   55  tmux ls
+   56  tmux  new-session -s homework
+   57  tmux attach -t homework3
+   58  tmux  new-session -s homework
+   59  tmux ls
+   60  tmux attach -t homework
+   61  tmux kill-session -t 0
+   62  pwd
+   63  cd ..
+   64  pwd
+   65  ed ..
+   66  pwd 
+   67  cd ..
+   68  cd /mnt/scratch/CS131_jelenag/quiz_amazon_reviews.tsv
+   69  pwd
+   70  cut -f7 /mnt/scratch/CS131_jelenag/quiz_amazon_reviews.tsv|sort|uniq -c|sort -nr|head -1
+   71  cut -f2 /mnt/scratch/CS131_jelenag/quiz_amazon_reviews.tsv|sort|uniq -c|sort -nr|head -1
+   72  cut -f2 /mnt/scratch/CS131_jelenag/quiz_amazon_reviews.tsv|sort|uniq -c|les
+   73  cut -f2 /mnt/scratch/CS131_jelenag/quiz_amazon_reviews.tsv|sort|uniq -c|less
+   74  cut -f2 /mnt/scratch/CS131_jelenag/quiz_amazon_reviews.tsv|sort|uniq -c|wc -l
+   75  cut -f2 /mnt/scratch/CS131_jelenag/quiz_amazon_reviewstvs|sort|uniq -c|sort -nr|head -1
+   76  cut -f2 /mnt/scratch/CS131_jelenag/quiz_amazon_reviews.tsv|sort|uniq -c|sort -nr 
+   77  cut -f2 /mnt/scratch/CS131_jelenag/quiz_amazon_reviews.tsv|sort|uniq -c|sort -nr |head -5
+   78  pwd
+   79  cd ..
+   80  pwd
+   81  mkdir -p /mnt/scratch/CS131_jelenag/students/<your_username>/hw04
+   82  cd /mnt/scratch/CS131_jelenag/students/<your_username>/hw04
+   83  mkdir -p /mnt/scratch/CS131_jelenag/students/<your_username>/hw04
+   84  cd /mnt/scratch/CS131_jelenag/students/<your_username>/hw04
+   85  mkdir -p /mnt/scratch/CS131_jelenag/students/olas@sjsu/hw4
+   86  pwd
+   87  cd ..
+   88  cd /mnt/scratch/CS131_jelenag/quiz_amazon_reviews.tsv
+   89  pwd
+   90  /etc/init
+   91  ps auc
+   92  ps -e
+   93  ps -u <user>
+   94  ps -t <tty?
+   95  ps -t <tty>
+   96  ps aux
+   97  ps -eo pid,ppid,cmd | less
+   98  pwd
+   99  cd ..
+  100  pwd
+  101  ps aux
+  102  ps -eo pid,ppid,cmd | less
+  103  pwd
+  104  cd ..
+  105  pwd
+  106  ls
+  107  ps aux
+  108  sleep 40 &
+  109  fg %1
+  110  sleep 60 
+  111  kill -1
+  112  ls -lhS
+  113  tmux new -s project
+  114  sleep 60
+  115   cp /mnt/scratch/CS131_jelenag/reviews.tsv ~/
+  116  pwd
+  117  cp /mnt/scratch/CS131_jelenag
+  118  cp /mnt/scratch/CS131_jelenag/reviews/tsv
+  119  cp /mnt/scratch/CS131_jelenag/reviews.tsv
+  120  pwd
+  121  cd ..
+  122  pwd
+  123  ps aux
+  124  sleep 60
+  125  pwd
+  126  pwd
+  127  cd ..
+  128  pwd
+  129  ls
+  130  ps aux
+  131  sleep 60
+  132  ls *.txt
+  133  ls .[b]ashrc
+  134  ls ../../*.txt
+  135  cd ..
+  136  pwd
+  137  cd olas@sjsu ~
+  138  pwd
+  139  cd CS131_jelenag/students/olas/
+  140  ls ../../*.txt
+  141  ls ???.txt
+  142  ls *.txt
+  143  pwd
+  144  cd CS131_jelenag/students/olas/
+  145  ps aux
+  146  ls *.txt
+  147  pwd
+  148  cd ..
+  149  pwd
+  150  ls
+  151  /mnt/scratch/CS131_jelenag/students/olas
+  152  mkdir -p /mnt/scratch/CS131_jelenag/students/olas
+  153  mkdir -p /mnt/scratch/CS131_jelenag/students/olas/hw04
+  154  cd /mnt/scratch/CS131_jelenag/students/olas/hw04
+  155  ls note?.txt
+  156  touch notex.txt
+  157  note1.txt
+  158  pwd
+  159  cd /mnt/scratch/CS131_jelenag/students
+  160  mkdir -p olas/hw04
+  161  pwd
+  162  cd /mnt/scratch/CS131_jelenag/students/olas/hw04
+  163  pwd
+  164  tmux new-session -s homework4
+  165  ls
+  166  ls /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip 
+  167  mkdir testdir
+  168  rm -i file
+  169  ls -a
+  170  pwd
+  171  cd ..
+  172  pwd
+  173  ls
+  174  ls -a
+  175  ls -lh
+  176  ls /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip 
+  177  ls
+  178  cd ../../
+  179  mkdir ../shared
+  180  cp file1.txt file2.txt
+  181  pwd
+  182  cd /mnt/scratch/CS131_jelenag/students/olas
+  183  pwd
+  184  cat file | head -n 5
+  185  ;s
+  186  ls
+  187  cat /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv | head -n 5
+  188  tail -n 5 /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv
+  189  mkdir testdir
+  190  mkdir dir1 dir2 dir3
+  191  more /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv 
+  192  :q
+  193  grep -i great /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv | wc -l
+  194  grep -i curse /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv | wc -l
+  195  grep -r -w -i "curse" /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv
+  196  pwd
+  197  cd ..
+  198  ls
+  199  cd /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip
+  200  cd /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv
+  201  pwd
+  202  ls
+  203  pwd
+  204  cd ..
+  205  ls
+  206  cd /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv
+  207  cat amazon_reviews_multilingual_US_v1_00.tsv | head -1
+  208  ls /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip
+  209  grep -i what reviews.tsv | wc -l
+  210  grap -r 
+  211  grap -r 'what' /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv
+  212  grep 'what' /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv
+  213  pwd
+  214  ls
+  215  cat /mnt/scratch/CS131_jelenag/amazon_reviews_10k_random.tsv | head -n 5
+  216  pwd
+  217  cd ..
+  218  ls
+  219  cat amazon_reviews_multilingual_US_v1_00.tsv 
+  220  pwd
+  221  cd ..
+  222  pwd
+  223  ls
+  224  cd /mnt/scratch/CS131_jelenag/
+  225  ls /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv
+  226  mkdir testdir
+  227  cp file1.txt 
+  228  cp /mnt/scratch/CS131_jelenag/
+  229  pwd
+  230  ls
+  231  head -1000 /mnt/scratch/CS131_jelenag/reviews.tsv.zip > 
+  232  pwd
+  233  echo $PWD
+  234  pwd
+  235  ls
+  236  pwd
+  237  cd ..
+  238  ls
+  239  cd /mnt/scratch/CS131_jelenag/students
+  240  mkdir -p olas/hw04
+  241  cd olas/hw04
+  242  pwd
+  243  ls /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip
+  244  cat /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv | head -n 5
+  245  cd file1.txt
+  246  touch file1.txt
+  247  touch file2.txt
+  248  cp file1.txt file2.txt
+  249  more /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv
+  250  touch notes.txt note1.txt noteA.md .bashrc fake.tsv
+  251  ls -l
+  252  ls note?.txt
+  253  mkdir -p logs
+  254  unzip -p /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip | head -n 1000 > logs/a.log
+  255  unzip -p /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip | head -n 2000 | tail -n 1000 > logs/b.log
+  256  unzip -p /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip | head -n 3000 | tail -n 1000 > logs/c.log
+  257  ls -lh logs
+  258  find logs -name ".log" | xargs wc -1 > find_xargs_output.txt
+  259  find logs -name "*.log" -exec wc -l {} \; > find_exec_output.txt
+  260  cat find_exec_cat find_exec_output.txt >> find_report.txt
+  261  cat find_exec_output.txt >> find_report.txt
+  262  head -n 1 /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv > amazon_reviews_10k_random_hw4.tsv
+  263  head -n 1 /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv > amazon_reviews_10k_random_hw4.tsv 
+  264  pwd
+  265  cd ..
+  266  ls
+  267  cd /mnt/scratch/CS131_jelenag/students
+  268  mkdir -p olas/hw04
+  269  cd olas/hw04
+  270  pwd
+  271  tmux new-session -s homework4
+  272  echo "tmux session started on $(09/18)" > tmux_notes.txt
+  273  tmux new-session -s homework4
+  274  script hw04_session.txt
+  275  head -n 1 /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv > amazon_reviews_10k_random_hw4.tsv
+  276  tail -n +2 /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv | shuf -n 10000 >> amazon_reviews_10k_random_hw4.tsv
+  277  touch notes.txt note1.txt noteA.txt .bashrc fake.tsv
+  278  ls -l
+  279  ls note?.txt
+  280  mkdir -p logs
+  281  unzip -p /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip | head -n 1000 > logs/a.log
+  282  unzip -p /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip |head -n 2000 | tail -n 1000 > logs/b.log
+  283  unzip -p /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.zip | head -n 3000 |tail -n 1000 > logs/c.log
+  284  ls -lh logs
+  285  find logs -name "*.log" -exec wc -1 {} \; > find_exec_output.txt
+  286  find logs -name "*.log" -exec wc -l {} \; > find_exec_output.tx
+  287  cat find_exec_output.txt >> find_report.txt
+  288  head -n 1 /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv > amazon_reviews_10k_random_hw4.tsv
+  289  tail -n +2 /mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv | shuf -n 10000 >> amazon_reviews_10k_random_hw4.tsv
+  290  wc -l amazon_reviews_10k_random_hw4.tsv
+  291  echo "REGEX REPORT - $(date)" > regex_report.txt
+  292  echo -e "\nCount 'great' or 'greatest' (case-insensitive):" >> regex_report.txt
+  293  grep -E -i -c "great(est)?" amazon_reviews_10k_random_hw4.tsv >> regex_report.txt
+  294  echo -e "\nTitles starting with uppercase (sample up to 20):" >> regex_report.txt
+  295  cut -f6 amazon_reviews_10k_random_hw4.tsv | grep -E "^[A-Z]" | head -n 20 >> regex_report.txt
+  296  echo -e "\nCount titles ending with a digit:" >> regex_report.txt
+  297  cut -f6 amazon_reviews_10k_random_hw4.tsv | grep -E "[0-9]$" | wc -l >> regex_report.txt
+  298  echo -e "\nSample lines mentioning 'return' (up to 20):" >> regex_report.txt
+  299  grep -i "return" amazon_reviews_10k_random_hw4.tsv | head -n 20 >> regex_report.txt
+  300  echo -e "\nCount lines mentioning 'return':" >> regex_report.txt
+  301  grep -i -c "return" amazon_reviews_10k_random_hw4.tsv >> regex_report.txt
+  302  echo -e "\nCount lines NOT mentioning 'return':" >> regex_report.txt
+  303  grep -vi -c "return" amazon_reviews_10k_random_hw4.tsv >> regex_report.txt
+  304  less regex_report.txt
+  305  echo "PIPELINES REPORT - $(date)" > pipelines_report.txt
+  306  echo -e "\nStar rating histogram (col 8):" >> pipelines_report.txt
+  307  cut -f8 amazon_reviews_10k_random_hw4.tsv | tail -n +2 | sort | uniq -c | sort -nr >> pipelines_report.txt
+  308  mkdir -p out
+  309  cut -f8 amazon_reviews_10k_random_hw4.tsv | tail -n +2 | sort | uniq -c | sort -nr | tee out/hist_star_10k.txt >> pipelines_report.txt
+  310  echo -e "\nTop 10 product IDs (col 5):" >> pipelines_report.txt
+  311  cut -f5 amazon_reviews_10k_random_hw4.tsv | tail -n +2 | sort | uniq -c | sort -nr | head -n 10 >> pipelines_report.txt
+  312  echo -e "\nTop 10 products with titles (col 5 + col 6):" >> pipelines_report.txt
+  313  cut -f5,6 amazon_reviews_10k_random_hw4.tsv | tail -n +2 | sort | uniq -c | sort -nr | head -n 10 > top_products.txt
+  314  cat top_products.txt >> pipelines_report.txt
+  315  head -n 5000 amazon_reviews_10k_random_hw4.tsv | tail -n +2 | cut -f5 | sort > first_ids.txt
+  316  tail -n 5000 amazon_reviews_10k_random_hw4.tsv | cut -f5 | sort > last_ids.txt
+  317  comm -3 first_ids.txt last_ids.txt | head -n 20 > first_vs_last_diff.txt
+  318  echo -e "\nSample differences between first and last 5k product IDs (up to 20):" >> pipelines_report.txt
+  319  cat first_vs_last_diff.txt >> pipelines_report.txt
+  320  mkdir -p ids/CUSTOMERS ids/PRODUCTS
+  321  cut -f2 amazon_reviews_10k_random_hw4.tsv | tail -n +2 | sort | uniq -c | sort -nr | head -n 20 > top_customers_list.txt
+  322  cat top_customers_list.txt
+  323  tr -s ' ' < top_customers_list.txt | cut -d' ' -f2 > top_customer_ids.txt
+  324  echo "Top 3 customer IDs (chosen):"
+  325  head -n 3 top_customer_ids.txt
+  326  i=1
+  327  while read -r cid; do   if [ $i -le 3 ]; then     grep -F "$cid" amazon_reviews_10k_random_hw4.tsv > ids/CUSTOMERS/${cid}.txt;     echo "Created ids/CUSTOMERS/${cid}.txt";   fi;   i=$((i+1)); done < top_customer_ids.txt
+  328  tr -s ' ' < top_products.txt | cut -d' ' -f2 > top_product_ids.txt
+  329  echo "Top 3 product IDs (chosen):"
+  330  head -n 3 top_product_ids.txt
+  331  i=1
+  332  while read -r pid; do   if [ $i -le 3 ]; then     grep -F "$pid" amazon_reviews_10k_random_hw4.tsv > ids/PRODUCTS/${pid}.txt;     echo "Created ids/PRODUCTS/${pid}.txt";   fi;   i=$((i+1)); done < top_product_ids.txt
+  333  mkdir -p share
+  334  chmod 770 share
+  335  ls -ld share > perm_demo.txt
+  336  touch share/file1 share/file2
+  337  mkdir -p share/subdir
+  338  chmod -R 770 share
+  339  ls -lR share >> perm_demo.txt
+  340  ln share/file1 file1_hardlink
+  341  ln -s share/file1 file1_symlink
+  342  ls -li file1* >> perm_demo.txt
+  343  cat perm_demo.txt
+  344  echo "overwrite" > test.txt
+  345  echo "append" >> test.txt
+  346  cat test.txt > io_demo.txt
+  347  ls not_a_file 2> error_only.txt
+  348  ls not_a_file &> both_out_and_err.txt
+  349  ls -l error_only.txt both_out_and_err.txt >> io_demo.txt
+  350  cut -f8 amazon_reviews_10k_random_hw4.tsv | tail -n +2 | sort | uniq -c | tee star_counts.txt >> io_demo.txt
+  351  history > hw04_history.txt

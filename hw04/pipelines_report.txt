@@ -1,0 +1,59 @@
+PIPELINES REPORT - Fri Sep 19 11:36:48 EDT 2025
+
+Star rating histogram (col 8):
+   6359 5
+   1850 4
+    786 3
+    616 1
+    389 2
+   6359 5
+   1850 4
+    786 3
+    616 1
+    389 2
+
+Top 10 product IDs (col 5):
+    102 600633062
+     83 245449872
+     70 488246640
+     60 343185803
+     59 46324555
+     57 582629146
+     56 93816562
+     55 627793267
+     53 9632738
+     44 265040255
+
+Top 10 products with titles (col 5 + col 6):
+     70 488246640	The Secret Society® - Hidden Mystery
+     60 343185803	Google Chromecast HDMI Streaming Media Player
+     59 46324555	Candy Crush Saga
+     57 582629146	The Fault in Our Stars
+     53 9632738	Minecraft
+     46 93816562	Gone Girl: A Novel
+     45 627793267	The Girl on the Train: A Novel
+     44 265040255	My Horse
+     40 846062547	101-in-1 Games
+     35 879319057	Subway Surfers
+
+Sample differences between first and last 5k product IDs (up to 20):
+	100047036
+	100259223
+1002835
+	1005285
+	100599530
+100836106
+	101198112
+101257542
+	101368587
+	101502671
+	101502671
+	101502671
+101563682
+	101567669
+101867755
+	101877911
+101882262
+101990897
+	102188073
+10229987

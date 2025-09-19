@@ -1,0 +1,12 @@
+drwxrwx--- 2 olas jelenag 4096 Sep 19 11:47 share
+share:
+total 4
+-rwxrwx--- 1 olas jelenag    0 Sep 19 11:48 file1
+-rwxrwx--- 1 olas jelenag    0 Sep 19 11:48 file2
+drwxrwx--- 2 olas jelenag 4096 Sep 19 11:49 subdir
+
+share/subdir:
+total 0
+50593853 -rwxrwx--- 2 olas jelenag  0 Sep 19 11:48 file1_hardlink
+48237303 lrwxrwxrwx 1 olas jelenag 11 Sep 19 11:49 file1_symlink -> share/file1
+48237200 -rw-r--r-- 1 olas jelenag  0 Sep 17 13:57 file1.txt

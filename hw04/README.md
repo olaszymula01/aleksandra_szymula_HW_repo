@@ -1,0 +1,2 @@
+
+I completed HW04 on the IBM server. I created a 10k sample preserving header and ran grep/cut/sort/uniq pipelines to generate histograms and top lists. I compared first/last halves and created files for several customer and product IDs. I used find -exec and xargs to compare approaches. One insight: a small number of products/customers account for many reviews. All commands and outputs were recorded in hw04_session.txt and hw04_history.txt.
