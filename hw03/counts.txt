@@ -1,0 +1,4 @@
+# counts for amazon_reviews_10k_random.tsv
+# Note: first number is total lines including header
+total_lines_including_header: 10001
+total_data_lines_excluding_header: 10000

@@ -1,0 +1,290 @@
+Script started on 2025-10-09 16:06:43-04:00
+bash-4.4$ https://chatgpt.com/c/68e7dc7c-3f54-8322-a13c-8cb69e396ed9#:~:text=rm%220%2Df%20hw03_session.txt%20hw03_history.txt%20amazon_reviews_full.tsv%20amazon_rreviews_10k_random.tsv[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kls -l /mnt/scratch/CS131_jelenag/amazon_mu[K[Kreviews_multilingual_US_v1_00.ttsv. zip /mnt/scratch/CS131_jelenag/reviews.tsv
+ls: cannot access '/mnt/scratch/CS131_jelenag/amazon_reviews_multilingual_US_v1_00.tsv.': No such file or directory
+ls: cannot access 'zip': No such file or directory
+-rw-rw-r-- 1 jelenag jelenag 16889904 Sep 14 22:09 /mnt/scratch/CS131_jelenag/reviews.tsv
+bash-4.4$ cp /mnt/scratch/CS131_jelenag/ew[K[Kreviews.tsv ./amazon_reviews_full.tsv
+bash-4.4$ ls -lh amazon_reviews_full.tsv
+-rw-r--r-- 1 olas jelenag 17M Oct  9 16:09 amazon_reviews_full.tsv
+bash-4.4$ head -n 2 amazon_reviews_full/[K.tsv
+marketplace	customer_id	review_id	product_id	product_parent	product_title	product_category	star_rating	helpful_votes	total_votes	vine	verified_purchase	review_headline	review_body	review_date
+US	53096384	R63J84G1LOX6R	1563890119	763187671	The Sandman Vol. 1: Preludes and Nocturnes	Books	4	0	1	N	N	ignore the review below	this is the first 8 issues of the series. it is the starting point of all this... it also contains the sound of her wings. issue #8. which is the first appearance of death. and many peoples favorite issue. its not the best of the collected works. but its the start of them.	1995-08-13
+bash-4.4$ head -n 1 amazon_reviews_full.tsv > amazon_reviews_10k_random.tsv
+bash-4.4$ 
+bash-4.4$ if command -v shuf >/dev/null 2>&1; then
+>   tail -n +2 amazon_reviews_full.tsv | shuf -n 10000 >> amazon_reviews_10k_randdom.tsv
+> else
+>   tail -n +2 amazon_reviews_full.tsv > tmp_all_data.tsv
+>   python3 - <<'PY' >> amazon_reviews_10k_random.tsv
+> import random,sys
+> lines = open('tmp_all_data.tsv','r',encoding='utf-8',errors='ignore').read().spplitlines()
+> sample = random.sample(lines, 10000)
+> sys.stdout.write("\n".join(sample))
+> PY
+>   rm -f tmp_all_data.tsv
+> fi
+bash-4.4$ wc -l amazon_reviews_10k_random.tsv
+10001 amazon_reviews_10k_random.tsv
+bash-4.4$ head -n 2 amazon_reviews_10k_random.tsv
+marketplace	customer_id	review_id	product_id	product_parent	product_title	product_category	star_rating	helpful_votes	total_votes	vine	verified_purchase	review_headline	review_body	review_date
+US	51733137	R290XSIMBSZYGK	B0000024U8	292567335	Super Session	Music	4	2	2	N	N	old classic stuff	I BOUGHT THE ALBUM TWICE WHEN I WAS YOUNGER NOW I`M READY FOR THE SECOND CD THAT MIGHT TELL YOU SOMETHING	1999-04-03
+bash-4.4$ total_with_header=$(wc -l < amazon_reviews_10k_random.tsv)
+bash-4.4$ total_without_header=$(( total_with_header - 1 ))
+bash-4.4$ cat > counts.txt <<EOF
+> # counts for amazon_reviews_10k_random.tsv
+> # Note: first number is total lines including header
+> total_lines_including_header: $total_with_header
+> total_data_lines_excluding_header: $total_without_header
+> EOF
+bash-4.4$ 
+bash-4.4$ cat counts.txt
+# counts for amazon_reviews_10k_random.tsv
+# Note: first number is total lines including header
+total_lines_including_header: 10001
+total_data_lines_excluding_header: 10000
+bash-4.4$ tail -n +2 amazon_reviews_10k_random.tsv | cut -f8 | sort | uniq -c | ssort -nr > hist_star_rating.txt
+bash-4.4$ echo "Saved hist_star_rating.txt"
+Saved hist_star_rating.txt
+bash-4.4$ cat hist_star_rating.txt
+   7096 5
+   1410 4
+    569 3
+    519 1
+    406 2
+bash-4.4$ tail -n +2 amazon_reviews_10k_random.tsv | cut -f2 | sort | uniq -c | ssort -nr | head -n 10 > top_customers.txt
+bash-4.4$ echo "Saved top_customers.txt"
+Saved top_customers.txt
+bash-4.4$ cat top_customers.txt
+     37 51048555
+     30 52567415
+     26 52932081
+     22 52678050
+     20 52779944
+     19 51922459
+     13 52684657
+     13 52065727
+     13 51310395
+     10 51814776
+bash-4.4$ tail -n +2 amazon_reviews_10k_random.tsv | cut -f4,6 | sort | uniq -c || sort -nr | head -n 10 | \
+> while read -r cnt rest; do printf "%s\t%s\n" "$cnt" "$rest"; done > top_productts.txt
+bash-4.4$ echo "Saved top_products.txt"
+Saved top_products.txt
+bash-4.4$ head -n 10 top_products.txt
+115	0399143904	Rainbow Six
+84	B00000DGUG	Supposed Former Infatuation Junkie
+84	0684874350	Angela's Ashes (The Frank McCourt Memoirs)
+81	0385484518	Tuesdays with Morrie: An Old Man, A Young Man and Life's Greatest Lesson
+80	0385493800	The Testament
+75	0375707972	The Reader
+73	B00000ADG2	The Miseducation Of Lauryn Hill
+63	0812550706	Ender's Game (The Ender Quintet)
+58	B00000IQMT	Star Wars Episode I: The Phantom Menace - Original Motion Picture Soundtrack
+58	B00000DHRZ	Americana
+bash-4.4$ tail -n +2 amazon_reviews_10k_random.tsv | cut -f7 | sort | uniq -c | ssort -nr > hist_categories.txt
+bash-4.4$ echo "Saved hist_categories.txt"
+Saved hist_categories.txt
+bash-4.4$ head -n 20 hist_categories.txt
+   5919 Music
+   3956 Books
+     74 Electronics
+     32 Video
+     19 Video DVD
+bash-4.4$ vi README.md
+[?2004h[?1049h[22;0;0t[?1h=[?2004h[1;24r[?12h[?12l[27m[23m[29m[m[H[2J[?25l[24;1H"README.md" [New File][2;1H[94m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [1;1H[?25h[?25l[m[24;1H[K[24;1H:[?2004h[?25hwq[?25l[?2004l"README.md" [New] 0L, 0C written
+[?2004l[?1l>[?25h[?1049l[23;0;0tbash-4.4$ vi README.md
+[?2004h[?1049h[22;0;0t[?1h=[?2004h[1;24r[?12h[?12l[27m[23m[29m[m[H[2J[?25l[24;1H"README.md" 0L, 0C[2;1H[94m~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                               [11;1H~                                                                               [12;1H~                                                                               [13;1H~                                                                               [14;1H~                                                                               [15;1H~                                                                               [16;1H~                                                                               [17;1H~                                                                               [18;1H~                                                                               [19;1H~                                                                               [20;1H~                                                                               [21;1H~                                                                               [22;1H~                                                                               [23;1H~                                                                               [1;1H[?25h[?25l[m[24;1H[1m-- INSERT --[m[24;13H[K[1;1H# HW03: UNIX Data Wrangling[2;1H[K[3;1H**Name:** Aleksandra Szymula  [3;31H[K[4;1H**Co[4;5H[K[4;5H[?25h[?25lurse:** CS131 —[4;21HFall 2025
+**Instructor:** Jelena Gligorijevic  [5;38H[K[5;38H[?25h[?25l[6;1H[K[7;1H---[7;4H[K[8;1H[K[9;1H## Overview[9;12H[K[10;1HThis homework focused on practicing basic UNIX[10;47H[K[10;47H[?25h[?25l command-line tools for data wrangg[11;1Hling and summarization. I used [11;32H[K[11;32H[?25h[?25lcommands like `gzip`, `cut`, `sort`, `uniq -c`, ``[12;1Hwc`, redirectio[12;16H[K[12;16H[?25h[?25ln (`>`), and text editors (`vi`) to explore and summarize a data[?25h[?25lss[13;1Het of Amazon product reviews.[13;30H[K[14;1H[K[15;1HThe dataset was provided on the[15;32H[K[15;32H[?25h[?25l IBM server as `reviews.tsv` (originally from `amm[16;1Hazon_reviews_m[16;15H[K[16;15H[?25h[?25lultilingual_US_v1_00.tsv.zip`). I copied it into my scratch dir[?25h[?25lectt[17;1Hory and created a random 10,000-row sample that included a h[17;61H[K[17;61H[?25h[?25leader.[18;1H[K[19;1H---[19;4H[K[20;1H[K[21;1H## Commands Used[21;17H[K[22;1H- `cp`, `ls`, `head`, and `wc -l`[22;34H[K[22;34H[?25h[?25l to inspect and copy the dataset.
+- `shuf` and `tail -n +2` to [23;30H[K[23;30H[?25h[?25lgenerate a random 10K sample while keeping the head[23;1H[94m@@@                                                                             [1;23r[m[1;1H[2M[1;24r[21;1H- `shuf` and `tail -n +2` to generate a random 10K sample while keeping the headd[22;1Her row.
+- `c[24;11H[1m(paste) --[23;5H[?25h[?25l[mut` to extract specific columns for analysis (e.g., `star_ratin[?25h[?25lg`, `customer[23;1H[94m@@@                                                                             [1;23r[m[1;1H[2M[1;24r[21;1H- `cut` to extract specific columns for analysis (e.g., `star_rating`, `customerr[22;1H_id`, `product_id`, etc.).
+- `sort | uniq -c | sor[?25h[?25lt -nr` to create frequency tables (histograms).[23;13H[?25h[?25l[1;23r[23;1H
+[1;24r[23;1H- `head -n` and redirection (`>`, `>>`) to save the outputs into text files.[?25h[?25l[23;29H[?25h[?25l[1;23r[1;1H[2M[1;24r[22;1H- `vi` to create this README file.
+- `script` to capture the full terminal session into `hw03_session.txt`.[21;14H[?25h[?25l[1;23r[1;1H[6M[1;24r[19;1H---
+
+## Results Summary
+###  Counts
+- Total lines including header: **10001**[1;23r[23;1H
+[1;24r[23;1H-[?25h[?25l Total data lines excluding header: **10000**[22;17H[?25h[?25l[1;23r[1;1H[3M[1;24r[22;1H###  Star Rating Distribution
+| Rating | Count |[1;23r[1;1H[2M[1;24r[22;1H|---------|--------|
+| 5 | 709[?25h[?25l6 |[22;10H[?25h[?25l[1;23r[1;1H[7M[1;24r[17;1H| 4 | 1410 |
+| 3 | 569 |
+| 1 | 519 |
+| 2 | 406 |
+
+**Observation:** The majority of reviews (about 70%) gave 5-star ratings
+[94m~                                                                               [22;73H[?25h[?25l[m, showinn[23;1Hg strong positive bias in user feedback.[23;41H[K[23;14H[?25h[?25l[1;23r[1;1H[2M[1;24r[23;1H###  Top 10 Customers[?25h[?25l[1;23r[1;1H[3M[1;24r[21;1H| Reviews | Customer ID |
+|----------|--------------|
+| 37 | 51048555 |[23;10H[?25h[?25l[1;23r[1;1H[3M[1;24r[21;1H| 30 | 52567415 |
+| 26 | 52932081 |
+| 22 | 52678050 |[?25h[?25l[1;23r[1;1H[4M[1;24r[20;1H| 20 | 52779944 |
+| 19 | 51922459 |
+| 13 | 52684657 |
+| 13 | 52065727 |[23;9H[?25h[?25l[1;23r[1;1H[4M[1;24r[20;1H| 13 | 51310395 |
+| 10 | 51814776 |
+
+**Observation:** A few customers are very active reviewers, contributin[?25h[?25lg dozens[94m@@@                                                                             [1;23r[m[1;1H[4M[1;24r[19;1H**Observation:** A few customers are very active reviewers, contributing dozens  [20;1Hof reviews each.
+
+###  Top 10 Products
+| Reviews | Pro[?25h[?25lduct ID | Product Title |[?25h[?25l[1;23r[23;1H
+[1;24r[23;1H|----------|-------------|----------------|[22;5H[?25h[?25l[1;23r[1;1H[2M[1;24r[22;1H| 115 | 0399143904 | Rainbow Six |
+| 84 | B00000DGUG | Supposed [?25h[?25lFormer Infatuation Junkie |[23;34H[?25h[?25l[1;23r[23;1H
+[1;24r[23;1H| 84 | 0684874350 | Angela's Ashes (The Frank McCourt Memoirs) |[23;30H[?25h[?25l[1;23r[23;1H
+[1;24r[23;1H| 81 | 0385484518 | Tuesdays with Morrie |[23;13H[?25h[?25l[1;23r[1;1H[2M[1;24r[22;1H| 80 | 0385493800 | The Testament |
+| 75 | 0375707972 | The Reader |[9C[?25h[?25l[1;23r[23;1H
+[1;24r[23;1H| 73 | B00000ADG2 | The Miseducation Of Lauryn Hill |[23;16H[?25h[?25l[1;23r[1;1H[2M[1;24r[22;1H| 63 | 0812550706 | Ender's Game |
+| 58 | B00000IQMT | Star Wars Episode I Soundtrack |[23;26H[?25h[?25l[1;23r[23;1H
+[1;24r[23;1H| 58 | B00000DHRZ | Americana |[24C[?25h[?25l[1;23r[1;1H[2M[1;24r[23;1H**Observation:** Books and music albums dominate the top products, showing these[23;1H[94m@@@                                                                             [1;23r[m[23;1H
+[1;24r[22;1H**Observation:** Books and music albums dominate the top products, showing thesee[23;1H categories generate the most engageme[?25h[?25lnt.[23;14H[?25h[?25l[1;23r[1;1H[4M[1;24r[21;1H###  Category Histogram
+| Category | Count |
+|-----------|--------|[?25h[?25l[1;23r[1;1H[3M[1;24r[21;1H| Music | 5919 |
+| Books | 3956 |
+| Electronics | 74 |[1;23r[1;1H[4M[1;24r[20;1H| Video | 32 |
+| Video DVD | 19 |
+
+**Observation:** Most revi[?25h[?25lews are concentrated in **Music** and **Books**, with[94m@@@                                                                             [1;23r[m[23;1H
+[1;24r[22;1H**Observation:** Most reviews are concentrated in **Music** and **Books**, with  [23;1Honly a sm[?25h[?25lall number in other categories.[23;12H[?25h[?25l[1;23r[1;1H[5M[1;24r[20;1H---
+
+## Reflection
+This assignment helped reinforce my understanding of shell pipelines and t[?25h[?25lext pr[23;1H[94m@@@                                                                             [1;23r[m[23;1H
+[1;24r[22;1HThis assignment helped reinforce my understanding of shell pipelines and text prr[23;1Hocessing. I learned how to chain simple UNIX commands to [?25h[?25lperform meaningful data[24;1H[?25h[?25l[23;1H[94m@@@                                                                             [1;23r[m[23;1H
+[1;24r[22;1Hocessing. I learned how to chain simple UNIX commands to perform meaningful dataa[23;1H analysis without specialized software. Using `cut`, `s[?25h[?25lort`, and `uniq -c` effec[23;1H[94m@@@                                                                             [1;23r[m[23;1H
+[1;24r[22;1H analysis without specialized software. Using `cut`, `sort`, and `uniq -c` effecc[23;1Htively replaced what would normal[?25h[?25lly be SQL group-by or spreadsheet pivot operati[23;1H[94m@@@                                                                             [1;23r[m[1;1H[5M[1;24r[18;1Htively replaced what would normally be SQL group-by or spreadsheet pivot operatii[19;1Hons.
+
+---
+
+#[?25h[?25l# Deliverables[31C[?25h[?25l[1;23r[23;1H
+[1;24r[23;1HAll required files are included in the `hw03/` folder:[23;11H[?25h[?25l[1;23r[1;1H[3M[1;24r[21;1H- `hw03_session.txt`
+- `hw03_history.txt`
+- `counts.txt`[?25h[?25l[1;23r[1;1H[3M[1;24r[21;1H- `hist_star_rating.txt`
+- `top_customers.txt`
+- `top_products.txt`[23;8H[?25h[?25l[24;1H[K[1;23r[1;1H[7M[1;24r[17;1H- `hist_categories.txt`
+- `README.md`
+
+---
+
+**End of README**
+[?25h[?25l
+:[?2004h[?25hwq[?25l[?2004l"README.md" 107L, 3490C written
+[?2004l[?1l>[?25h[?1049l[23;0;0tbash-4.4$ history > hw03_history.txt
+bash-4.4$ wc -l he0[K[Kw03_history.txt
+996 hw03_history.txt
+bash-4.4$ head -n 40 hw04[K3_history.txt
+    1  > [olas@sjsu ~]$ cd ~
+    2  > [olas@sjsu ~]$ mkdir -p hw05
+    3  > [olas@sjsu ~]$ cd hw05
+    4  > [olas@sjsu hw05]$ nano proj_sed.sh
+    5  > [olas@sjsu hw05]$ chmod +x proj_sed.sh
+    6  > [olas@sjsu hw05]$ ./proj_sed.sh
+    7  > HW05: starting…
+    8  > [0/4] Finding a product_id with HTML/punctuation in its reviews...
+    9  > [olas@sjsu hw05]$ head -n 50 ../review.tsv | cut -f4,14
+   10  > head: cannot open '../review.tsv' for reading: No such file or directory
+   11  > [olas@sjsu hw05]$ 
+   12  -bash: syntax error near unexpected token `aleksandraszymula@Mac'
+   13  [olas@sjsu hw05]$ olas@172.20.25.9's password: 
+   14  > Activate the web console with: systemctl enable --now cockpit.socket
+   15  > 
+   16  > Register this system with Red Hat Insights: insights-client --register
+   17  > Create an account or view all your systems at https://red.ht/insights-dashboard
+   18  > Last login: Tue Sep 30 16:02:29 2025 from 172.29.96.52
+   19  > [olas@sjsu ~]$ cd ~
+   20  > [olas@sjsu ~]$ ls -l
+   21  > total 1906388
+   22  > drwxr-xr-x 4 olas jelenag       4096 Sep 19 12:05 aleksandra_szymula_HW_repo
+   23  > -rw-r--r-- 1 olas jelenag          0 Sep 29 17:49 amazon_reviews_10k_random.tsv
+   24  > -rw-r--r-- 1 olas jelenag 1918304256 Sep 29 17:43 amazon_reviews_multilingual_US_v1_00.tsv
+   25  > -rw-r--r-- 1 olas jelenag          2 Sep 29 17:47 counts.txt
+   26  > drwxr-xr-x 3 olas jelenag       4096 Sep 27 16:10 cs131-f25
+   27  > drwxr-xr-x 2 olas jelenag       4096 Sep 17 12:25 dir1
+   28  > drwxr-xr-x 2 olas jelenag       4096 Sep 17 12:25 dir2
+   29  > drwxr-xr-x 2 olas jelenag       4096 Sep 17 12:25 dir3
+   30  > -rw-r--r-- 1 olas jelenag          0 Sep 29 17:47 hist_categories.txt
+   31  > -rw-r--r-- 1 olas jelenag          0 Sep 29 17:47 hist_star_rating.txt
+   32  > drwxr-xr-x 3 olas jelenag       4096 Sep 27 15:59 homework_assignments
+   33  > drwxr-xr-x 3 olas jelenag       4096 Sep 29 18:04 hw03
+   34  > -rw-r--r-- 1 olas jelenag       8192 Sep 10 01:07 hw03_session.txt
+   35  > drwxr-xr-x 7 olas jelenag       4096 Sep 19 11:57 hw04
+   36  > -rw-r--r-- 1 olas jelenag          0 Sep 24 13:12 input.txt
+   37  > -rw-r--r-- 1 olas jelenag          0 Sep 24 13:13 output.txt
+   38  > -rw-r--r-- 1 olas jelenag   16889904 Sep 24 13:15 reviews_trimmed.tsv
+   39  > -rw-r--r-- 1 olas jelenag   16889904 Sep 15 12:49 reviews.tsv
+   40  > drwxr-xr-x 2 olas jelenag       4096 Sep 17 12:25 testdir
+bash-4.4$ ls -l
+total 2552904
+-rw-r--r-- 1 olas jelenag    6743061 Oct  9 16:10 amazon_reviews_10k_random.tsv
+-rw-r--r-- 1 olas jelenag   16889904 Oct  9 16:09 amazon_reviews_full.tsv
+-rw-r--r-- 1 olas jelenag 2590375936 Oct  1 13:37 amazon_reviews_multilingual_US_v1_00.tsv
+-rw-r--r-- 1 olas jelenag        173 Oct  9 16:13 counts.txt
+-rw-r--r-- 1 olas jelenag         30 Sep 29 18:02 file1.txt
+-rw-r--r-- 1 olas jelenag         15 Sep 29 18:01 file2_renamed.txt
+-rw-r--r-- 1 olas jelenag         80 Oct  9 16:15 hist_categories.txt
+-rw-r--r-- 1 olas jelenag         50 Oct  9 16:13 hist_star_rating.txt
+-rw-r--r-- 1 olas jelenag      96820 Oct  9 16:20 hw03_history.txt
+-rw-r--r-- 1 olas jelenag      20480 Oct  9 16:20 hw03_session.txt
+-rw-r--r-- 1 olas jelenag       3490 Oct  9 16:19 README.md
+drwxr-xr-x 2 olas jelenag       4096 Sep 29 18:02 subfolder
+-rw-r--r-- 1 olas jelenag        170 Oct  9 16:14 top_customers.txt
+-rw-r--r-- 1 olas jelenag        481 Oct  9 16:14 top_products.txt
+bash-4.4$ wc -l amazon_reviews_10k_random.tsv 
+10001 amazon_reviews_10k_random.tsv
+bash-4.4$ echo "--- counts.txt ---"
+--- counts.txt ---
+bash-4.4$ cat counts.txt
+# counts for amazon_reviews_10k_random.tsv
+# Note: first number is total lines including header
+total_lines_including_header: 10001
+total_data_lines_excluding_header: 10000
+bash-4.4$ echo "--- hist_star_rating.txt ---"
+--- hist_star_rating.txt ---
+bash-4.4$ cat hist_star_rating.txt
+   7096 5
+   1410 4
+    569 3
+    519 1
+    406 2
+bash-4.4$ echo "--- top_customers.txt ---"
+--- top_customers.txt ---
+bash-4.4$ cat top_customers.txt
+     37 51048555
+     30 52567415
+     26 52932081
+     22 52678050
+     20 52779944
+     19 51922459
+     13 52684657
+     13 52065727
+     13 51310395
+     10 51814776
+bash-4.4$ echo "--- top_products.txt (first 10) ---"
+--- top_products.txt (first 10) ---
+bash-4.4$ head -n 10 top_products.txt
+115	0399143904	Rainbow Six
+84	B00000DGUG	Supposed Former Infatuation Junkie
+84	0684874350	Angela's Ashes (The Frank McCourt Memoirs)
+81	0385484518	Tuesdays with Morrie: An Old Man, A Young Man and Life's Greatest Lesson
+80	0385493800	The Testament
+75	0375707972	The Reader
+73	B00000ADG2	The Miseducation Of Lauryn Hill
+63	0812550706	Ender's Game (The Ender Quintet)
+58	B00000IQMT	Star Wars Episode I: The Phantom Menace - Original Motion Picture Soundtrack
+58	B00000DHRZ	Americana
+bash-4.4$ echo "--- hist_categories.txt (first 20) ---"
+--- hist_categories.txt (first 20) ---
+bash-4.4$ head -n 20 hist_categories.txt
+   5919 Music
+   3956 Books
+     74 Electronics
+     32 Video
+     19 Video DVD
+bash-4.4$ ls -l hw03_session.txt hw03_history.txt README.md
+-rw-r--r-- 1 olas jelenag 96820 Oct  9 16:20 hw03_history.txt
+-rw-r--r-- 1 olas jelenag 20480 Oct  9 16:20 hw03_session.txt
+-rw-r--r-- 1 olas jelenag  3490 Oct  9 16:19 README.md
+bash-4.4$ 
+bash-4.4$ 
+bash-4.4$ cd ~/am[Kleksandra_szymula_HW_repo/[K
+bash-4.4$ exit
+exit
+
+Script done on 2025-10-09 16:23:24-04:00

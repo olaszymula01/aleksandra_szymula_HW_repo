@@ -1,0 +1,5 @@
+   5919 Music
+   3956 Books
+     74 Electronics
+     32 Video
+     19 Video DVD
